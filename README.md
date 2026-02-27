@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">🌱 I’m currently learning Data Structures & Algorithms and Machine Learning<br>💬 Ask me about Web Development, Data Analysis, Machine Learning, IoT, and Backend Systems<br>🚀 Currently building AI-powered and real-world problem-solving applications<br>👯 I’m looking to collaborate on AI/ML and Full Stack projects<br>📫 How to reach me: khushirokade3150@gmail.com</p>
+<p align="left">🌱 I’m currently learning Data Structures & Algorithms and Machine Learning<br>💬 Ask me about Web Development, Data Analysis, Machine Learning, IoT, and Backend Systems<br>🚀 Currently building AI-powered and real-world problem-solving applications<br>👯 I’m looking to collaborate on AI/ML and Full Stack projects<br>[![Email](https://img.shields.io/badge/Email-khushirokade3150%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:khushirokade3150@gmail.com)</p>
 
 ###
 
