@@ -14,7 +14,7 @@ Aspiring Computer Engineer | AI/ML & GenAI Enthusiast | Passionate about DSA, Ba
 📫 How to reach me: <a href="mailto:khushirokade3150@gmail.com">khushirokade3150@gmail.com</a>
 </p>
 
-<br>
+
 
 <h3 align="left">Connect with me:</h3>
 
@@ -33,7 +33,7 @@ Aspiring Computer Engineer | AI/ML & GenAI Enthusiast | Passionate about DSA, Ba
   </a>
 </div>
 
-<br>
+
 
 <h3 align="left">Languages and Tools</h3>
 
