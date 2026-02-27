@@ -80,13 +80,3 @@
   <img width="5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="35" alt="canva logo"  />
 </div>
-
-###
-
-![](https://github-readme-stats.vercel.app/api?username=KhushiRokade&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://nirzak-streak-stats.vercel.app/?user=KhushiRokade&theme=tokyonight&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KhushiRokade&theme=tokyonight&hide_border=false&layout=compact)
-
-###
